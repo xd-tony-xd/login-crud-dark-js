@@ -1,0 +1,15 @@
+body{
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.dark{
+    background-color: black;
+    color: white;
+}
+.dark table{
+    color: white;
+}
+.dark .card{
+    background-color: black;
+    color: white;
+}

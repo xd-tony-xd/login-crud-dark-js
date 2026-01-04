@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!--boton de modo noche-->
+<div class="container mt-5">
+        <div class="text-end mb-3">
+            <button class="btn btn-dark" id="modonoche">🌑dark</button>
+        </div>
+         <!--login-->
+        <div id="login" class="card p-4 shadow">
+            <h3 class="mb-3">Login de referencia</h3>
+            <input type="text" id="email" class="form-control" placeholder="email">
+            <input type="password" id="password" class="form-control mt-2" placeholder="password">
+            <button class="btn btn-primary w-100 mt-2" id="btnLogin">Ingresar</button>
+            <p id="loginMsg" class="text-danger mt-2"></p>
+            
+        </div>
+         <!--crud= crear, read= leer, update= actualizar, delete= borrar-->
+        <div id="crud" class="d-none card p-4 shadow">
+            <h3 class="mb-3">Usuarios crud</h3>
+            <input type="text" id="nombre" class="form-control mb-2" placeholder="Nombre">
+            <input type="text" id="rol" class="form-control mb-2" placeholder="Rol">
+            <button class="btn btn-succes mb-3" id="btnGuardar" >Guardar</button>
+            <table class="table table-striped" >
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Rol</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla"></tbody>
+            </table>
+            <button class="btn btn-danger" id="logout"> Cerrar sesion</button>
+        </div>    
+</div>
+<script src="app.js"></script>
+    
+</body>
+</html>
